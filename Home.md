@@ -4,6 +4,6 @@ About Google-AI-Note wiki!
 
 # [AI Boost Bites : Gemini](https://github.com/Lin610313/Google-AI-Note/wiki/2AI-Boost-Bites-:-Gemini)
 
-# AI Boost Bites : NotebookLM
+# [AI Boost Bites : NotebookLM](https://github.com/Lin610313/Google-AI-Note/wiki/3AI-Boost-Bites-:-NotebookLM)
 
 # Google Workspace with Gemini
