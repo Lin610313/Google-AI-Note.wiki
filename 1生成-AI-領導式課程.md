@@ -9,3 +9,6 @@
 
 [1‐2生成式 AI：瞭解基礎概念](https://github.com/Lin610313/Google-AI-Note/wiki/1%E2%80%902%E7%94%9F%E6%88%90%E5%BC%8F-AI%EF%BC%9A%E7%9E%AD%E8%A7%A3%E5%9F%BA%E7%A4%8E%E6%A6%82%E5%BF%B5)
 
+[1-3生成式 AI：掌握幕後技術與環境](https://github.com/Lin610313/Google-AI-Note/wiki/1%E2%80%903%E7%94%9F%E6%88%90%E5%BC%8F-AI%EF%BC%9A%E6%8E%8C%E6%8F%A1%E5%B9%95%E5%BE%8C%E6%8A%80%E8%A1%93%E8%88%87%E7%92%B0%E5%A2%83)
+
+[1-4生成式 AI 應用程式：徹底改變工作方式](https://github.com/Lin610313/Google-AI-Note/wiki/1%E2%80%904%E7%94%9F%E6%88%90%E5%BC%8F-AI-%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%EF%BC%9A%E5%BE%B9%E5%BA%95%E6%94%B9%E8%AE%8A%E5%B7%A5%E4%BD%9C%E6%96%B9%E5%BC%8F)
