@@ -13,4 +13,4 @@
 
 [1-4生成式 AI 應用程式：徹底改變工作方式](https://github.com/Lin610313/Google-AI-Note/wiki/1%E2%80%904%E7%94%9F%E6%88%90%E5%BC%8F-AI-%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%EF%BC%9A%E5%BE%B9%E5%BA%95%E6%94%B9%E8%AE%8A%E5%B7%A5%E4%BD%9C%E6%96%B9%E5%BC%8F)
 
-[1-5生成式 AI 代理：實現組織轉型]()
+[1-5生成式 AI 代理：實現組織轉型](https://github.com/Lin610313/Google-AI-Note/wiki/1%E2%80%905%E7%94%9F%E6%88%90%E5%BC%8F-AI-%E4%BB%A3%E7%90%86%EF%BC%9A%E5%AF%A6%E7%8F%BE%E7%B5%84%E7%B9%94%E8%BD%89%E5%9E%8B)
